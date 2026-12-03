@@ -38,5 +38,4 @@ alias q-bg='quiet-bg'
 
 alias pi='ssh regev@10.0.0.16'
 
-alias luz='z; z luz; .venv/bin/python scripts/view_schedule.py; z -; echo'
-
+alias luz='pushd "$(zoxide query luz)"; .venv/bin/python scripts/view_schedule.py; popd; echo'
