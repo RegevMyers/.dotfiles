@@ -34,7 +34,7 @@ alias agpl='curl https://raw.githubusercontent.com/IQAndreas/markdown-licenses/r
 alias reload='source $HOME/.bashrc'
 
 alias q='quiet'
-alias q-bg='quiet-bg'
+alias qbg='quiet-bg'
 
 alias pi='ssh regev@10.0.0.16'
 
