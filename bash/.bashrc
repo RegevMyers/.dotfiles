@@ -176,6 +176,3 @@ if [ -z "$TMUX" ]; then
   fi
 fi
 
-
-
-. "$HOME/.local/share/../bin/env"
