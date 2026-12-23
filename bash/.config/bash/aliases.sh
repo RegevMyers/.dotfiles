@@ -3,13 +3,11 @@ alias j='just'
 alias t='eza --tree --all --git-ignore'
 alias f='fd --hidden --follow --type file --type symlink'
 alias d='dict -d wn'
-
+alias c='clear'
+alias xx='exit'
 alias fd='fdfind'
 
 alias minish="unset PROMPT_COMMAND; PS1='\[\033[0m\]¢ '"
-
-alias c='clear'
-alias cmsh="clear; minish"
 
 # TODO: replace with eza
 alias ll='ls -AlFh'
