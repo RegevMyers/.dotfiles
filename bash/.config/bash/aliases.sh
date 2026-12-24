@@ -37,3 +37,6 @@ alias qbg='quiet-bg'
 alias pi='ssh regev@10.0.0.16'
 
 alias luz='pushd "$(zoxide query luz)"; git pull && .venv/bin/python scripts/view_schedule.py; popd; echo'
+
+alias ff='fastfetch'
+
